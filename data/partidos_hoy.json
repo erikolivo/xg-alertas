@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-29",
-  "generado": "2026-11-29T22:18:37.719812+00:00",
-  "total": 274,
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T01:41:26.221898+00:00",
+  "total": 277,
   "partidos": [
     {
       "fixture_id": "401841315",
@@ -6142,7 +6142,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719712+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221759+00:00"
     },
     {
       "fixture_id": "401875095",
@@ -6165,7 +6165,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719718+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221776+00:00"
     },
     {
       "fixture_id": "401875019",
@@ -6188,7 +6188,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719726+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221787+00:00"
     },
     {
       "fixture_id": "401885386",
@@ -6211,7 +6211,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719733+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221797+00:00"
     },
     {
       "fixture_id": "401885391",
@@ -6234,7 +6234,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719741+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221806+00:00"
     },
     {
       "fixture_id": "401921362",
@@ -6257,7 +6257,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719748+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221814+00:00"
     },
     {
       "fixture_id": "401888239",
@@ -6280,7 +6280,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719756+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221824+00:00"
     },
     {
       "fixture_id": "401888237",
@@ -6303,7 +6303,73 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-11-29T22:18:37.719763+00:00"
+      "actualizado_en": "2026-11-30T01:41:26.221833+00:00"
+    },
+    {
+      "fixture_id": "401879221",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Coventry City",
+      "visitante": "Ipswich Town",
+      "home_id": "388",
+      "away_id": "373",
+      "hora_utc": "20:00",
+      "favorito": "Coventry City",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-11-30T01:41:26.221838+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401936053",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "Atlético Bucaramanga",
+      "visitante": "Deportivo Cali",
+      "home_id": "6137",
+      "away_id": "2672",
+      "hora_utc": "23:20",
+      "favorito": "Atlético Bucaramanga",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-11-30T01:41:26.221843+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401936046",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "América de Cali",
+      "visitante": "Millonarios",
+      "home_id": "8109",
+      "away_id": "5484",
+      "hora_utc": "01:30",
+      "favorito": "América de Cali",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-11-30T01:41:26.221850+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
