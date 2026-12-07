@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-07",
-  "generado": "2026-12-07T03:00:02.384174+00:00",
+  "generado": "2026-12-07T09:06:30.575640+00:00",
   "total": 412,
   "partidos": [
     {
@@ -10003,7 +10003,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384041+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575538+00:00"
     },
     {
       "fixture_id": "401875011",
@@ -10026,7 +10026,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384055+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575551+00:00"
     },
     {
       "fixture_id": "401875107",
@@ -10049,7 +10049,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384065+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575560+00:00"
     },
     {
       "fixture_id": "401885384",
@@ -10072,7 +10072,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384073+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575568+00:00"
     },
     {
       "fixture_id": "401888235",
@@ -10095,7 +10095,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384082+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575575+00:00"
     },
     {
       "fixture_id": "401878317",
@@ -10118,7 +10118,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384089+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575582+00:00"
     },
     {
       "fixture_id": "401937811",
@@ -10141,7 +10141,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384097+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575588+00:00"
     },
     {
       "fixture_id": "401937812",
@@ -10164,7 +10164,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T03:00:02.384103+00:00"
+      "actualizado_en": "2026-12-07T09:06:30.575594+00:00"
     }
   ]
 }
