@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-06",
-  "generado": "2026-12-06T22:30:07.528919+00:00",
-  "total": 410,
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T01:33:44.087819+00:00",
+  "total": 412,
   "partidos": [
     {
       "fixture_id": "401841315",
@@ -10003,7 +10003,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528855+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087717+00:00"
     },
     {
       "fixture_id": "401875011",
@@ -10026,7 +10026,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528862+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087730+00:00"
     },
     {
       "fixture_id": "401875107",
@@ -10049,7 +10049,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528868+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087739+00:00"
     },
     {
       "fixture_id": "401885384",
@@ -10072,7 +10072,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528874+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087747+00:00"
     },
     {
       "fixture_id": "401888235",
@@ -10095,7 +10095,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528880+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087755+00:00"
     },
     {
       "fixture_id": "401878317",
@@ -10118,7 +10118,51 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-06T22:30:07.528886+00:00"
+      "actualizado_en": "2026-12-07T01:33:44.087763+00:00"
+    },
+    {
+      "fixture_id": "401937811",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "América de Cali",
+      "visitante": "Atlético Bucaramanga",
+      "home_id": "8109",
+      "away_id": "6137",
+      "hora_utc": "01:15",
+      "favorito": "América de Cali",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-07T01:33:44.087766+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401937812",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "Millonarios",
+      "visitante": "Deportivo Cali",
+      "home_id": "5484",
+      "away_id": "2672",
+      "hora_utc": "01:15",
+      "favorito": "Millonarios",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-07T01:33:44.087770+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
