@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-07",
-  "generado": "2026-12-07T22:43:05.261484+00:00",
-  "total": 412,
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T01:38:26.928243+00:00",
+  "total": 415,
   "partidos": [
     {
       "fixture_id": "401841315",
@@ -10141,7 +10141,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T22:43:05.261440+00:00"
+      "actualizado_en": "2026-12-08T01:38:26.928186+00:00"
     },
     {
       "fixture_id": "401937812",
@@ -10164,7 +10164,73 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-07T22:43:05.261447+00:00"
+      "actualizado_en": "2026-12-08T01:38:26.928197+00:00"
+    },
+    {
+      "fixture_id": "401882849",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Rayo Vallecano",
+      "visitante": "Athletic Club",
+      "home_id": "101",
+      "away_id": "93",
+      "hora_utc": "19:00",
+      "favorito": "Athletic Club",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-08T01:38:26.928201+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401937813",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "Atlético Nacional",
+      "visitante": "Once Caldas",
+      "home_id": "5264",
+      "away_id": "2919",
+      "hora_utc": "00:30",
+      "favorito": "Atlético Nacional",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-08T01:38:26.928205+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401937810",
+      "liga_slug": "col.1",
+      "liga": "Liga BetPlay",
+      "liga_pais": "Colombia",
+      "local": "Independiente Santa Fe",
+      "visitante": "Independiente Medellín",
+      "home_id": "5488",
+      "away_id": "2690",
+      "hora_utc": "00:30",
+      "favorito": "Independiente Santa Fe",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-08T01:38:26.928209+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
