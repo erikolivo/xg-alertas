@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-08",
-  "generado": "2026-12-08T23:20:50.140125+00:00",
-  "total": 415,
+  "fecha": "2026-12-09",
+  "generado": "2026-12-09T01:29:57.696551+00:00",
+  "total": 416,
   "partidos": [
     {
       "fixture_id": "401841315",
@@ -10187,7 +10187,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-08T23:20:50.140068+00:00"
+      "actualizado_en": "2026-12-09T01:29:57.696488+00:00"
     },
     {
       "fixture_id": "401937813",
@@ -10210,7 +10210,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-08T23:20:50.140075+00:00"
+      "actualizado_en": "2026-12-09T01:29:57.696500+00:00"
     },
     {
       "fixture_id": "401937810",
@@ -10233,7 +10233,29 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-08T23:20:50.140082+00:00"
+      "actualizado_en": "2026-12-09T01:29:57.696508+00:00"
+    },
+    {
+      "fixture_id": "401938871",
+      "liga_slug": "mex.1",
+      "liga": "Liga MX",
+      "liga_pais": "Mexico",
+      "local": "Cruz Azul",
+      "visitante": "Guadalajara",
+      "home_id": "218",
+      "away_id": "219",
+      "hora_utc": "02:00",
+      "favorito": "Cruz Azul",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-09T01:29:57.696511+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
