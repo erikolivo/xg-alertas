@@ -7058,7 +7058,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-01T20:11:26.091163+00:00"
     },
     {
@@ -7311,7 +7314,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470715+00:00"
     },
     {
@@ -7334,7 +7340,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470723+00:00"
     },
     {
@@ -7357,7 +7366,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-02T22:09:21.470729+00:00"
     },
     {
@@ -7380,7 +7392,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-02T22:09:21.470737+00:00"
     },
     {
@@ -7403,7 +7418,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-02T22:09:21.470744+00:00"
     },
     {
@@ -7426,7 +7444,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470752+00:00"
     },
     {
@@ -7449,7 +7470,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470759+00:00"
     },
     {
@@ -7472,7 +7496,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 3
+      },
       "actualizado_en": "2026-12-02T22:09:21.470766+00:00"
     },
     {
@@ -7495,7 +7522,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 4,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-02T22:09:21.470772+00:00"
     },
     {
@@ -7518,7 +7548,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-02T22:09:21.470779+00:00"
     },
     {
@@ -7564,7 +7597,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470795+00:00"
     },
     {
@@ -7725,7 +7761,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470845+00:00"
     },
     {
@@ -7748,7 +7787,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-02T22:09:21.470852+00:00"
     },
     {
@@ -7771,7 +7813,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470858+00:00"
     },
     {
@@ -7794,7 +7839,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-02T22:09:21.470865+00:00"
     },
     {
@@ -7840,7 +7888,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-03T21:21:01.940514+00:00"
     },
     {
@@ -8024,7 +8075,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021032+00:00"
     },
     {
@@ -8047,7 +8101,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-05T22:30:10.021044+00:00"
     },
     {
@@ -8070,7 +8127,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 3
+      },
       "actualizado_en": "2026-12-05T22:30:10.021052+00:00"
     },
     {
@@ -8093,7 +8153,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021060+00:00"
     },
     {
@@ -8185,7 +8248,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-05T22:30:10.021085+00:00"
     },
     {
@@ -8208,7 +8274,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021091+00:00"
     },
     {
@@ -8277,7 +8346,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-05T22:30:10.021109+00:00"
     },
     {
@@ -8300,7 +8372,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021114+00:00"
     },
     {
@@ -8323,7 +8398,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021119+00:00"
     },
     {
@@ -8346,7 +8424,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 3
+      },
       "actualizado_en": "2026-12-05T22:30:10.021124+00:00"
     },
     {
@@ -8369,7 +8450,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021130+00:00"
     },
     {
@@ -8415,7 +8499,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021140+00:00"
     },
     {
@@ -8599,7 +8686,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021187+00:00"
     },
     {
@@ -8691,7 +8781,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 4
+      },
       "actualizado_en": "2026-12-05T22:30:10.021211+00:00"
     },
     {
@@ -8829,7 +8922,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021249+00:00"
     },
     {
@@ -8852,7 +8948,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-05T22:30:10.021255+00:00"
     },
     {
@@ -8875,7 +8974,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021262+00:00"
     },
     {
@@ -8898,7 +9000,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021267+00:00"
     },
     {
@@ -8944,7 +9049,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-05T22:30:10.021277+00:00"
     },
     {
@@ -8967,7 +9075,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 5,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021281+00:00"
     },
     {
@@ -8990,7 +9101,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021286+00:00"
     },
     {
@@ -9013,7 +9127,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021291+00:00"
     },
     {
@@ -9059,7 +9176,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-05T22:30:10.021301+00:00"
     },
     {
@@ -9082,7 +9202,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-05T22:30:10.021306+00:00"
     },
     {
@@ -9105,7 +9228,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528530+00:00"
     },
     {
@@ -9128,7 +9254,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-06T22:30:07.528544+00:00"
     },
     {
@@ -9174,7 +9303,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-06T22:30:07.528563+00:00"
     },
     {
@@ -9197,7 +9329,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-06T22:30:07.528570+00:00"
     },
     {
@@ -9266,7 +9401,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-06T22:30:07.528591+00:00"
     },
     {
@@ -9312,7 +9450,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528605+00:00"
     },
     {
@@ -9335,7 +9476,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528611+00:00"
     },
     {
@@ -9404,7 +9548,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528632+00:00"
     },
     {
@@ -9473,7 +9620,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-06T22:30:07.528654+00:00"
     },
     {
@@ -9496,7 +9646,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 4,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-06T22:30:07.528661+00:00"
     },
     {
@@ -9519,7 +9672,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 3,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528668+00:00"
     },
     {
@@ -9565,7 +9721,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-06T22:30:07.528682+00:00"
     },
     {
@@ -9588,7 +9747,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528689+00:00"
     },
     {
@@ -9680,7 +9842,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-06T22:30:07.528739+00:00"
     },
     {
@@ -9818,7 +9983,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528801+00:00"
     },
     {
@@ -9841,7 +10009,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 6,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-06T22:30:07.528808+00:00"
     },
     {
@@ -9864,7 +10035,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 0,
+        "goles_away": 0
+      },
       "actualizado_en": "2026-12-06T22:30:07.528815+00:00"
     },
     {
@@ -9979,7 +10153,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 1
+      },
       "actualizado_en": "2026-12-06T22:30:07.528849+00:00"
     },
     {
@@ -10140,7 +10317,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 1,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-08T23:20:50.140030+00:00"
     },
     {
@@ -10163,7 +10343,10 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null,
+      "resultado_final": {
+        "goles_home": 2,
+        "goles_away": 2
+      },
       "actualizado_en": "2026-12-08T23:20:50.140043+00:00"
     },
     {
