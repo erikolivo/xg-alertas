@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-10",
-  "generado": "2026-12-10T14:53:14.327242+00:00",
+  "generado": "2026-12-10T17:30:49.305357+00:00",
   "total": 424,
   "partidos": [
     {
@@ -10439,7 +10439,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327146+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305235+00:00"
     },
     {
       "fixture_id": "401882773",
@@ -10462,7 +10462,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327158+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305250+00:00"
     },
     {
       "fixture_id": "401884704",
@@ -10485,7 +10485,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327166+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305260+00:00"
     },
     {
       "fixture_id": "401874775",
@@ -10508,7 +10508,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327172+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305268+00:00"
     },
     {
       "fixture_id": "401876375",
@@ -10531,7 +10531,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327179+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305277+00:00"
     },
     {
       "fixture_id": "401885375",
@@ -10554,7 +10554,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327185+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305285+00:00"
     },
     {
       "fixture_id": "401921357",
@@ -10577,7 +10577,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327191+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305292+00:00"
     },
     {
       "fixture_id": "401888364",
@@ -10589,8 +10589,8 @@
       "home_id": "132334",
       "away_id": "132335",
       "hora_utc": "17:00",
-      "favorito": "",
-      "favorito_es_local": null,
+      "favorito": "Amed SFK",
+      "favorito_es_local": false,
       "tipo_pronostico": "monitoreo_automatico",
       "confianza": "",
       "cuota_local": null,
@@ -10600,7 +10600,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327198+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305299+00:00"
     },
     {
       "fixture_id": "401878924",
@@ -10623,7 +10623,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-10T14:53:14.327204+00:00"
+      "actualizado_en": "2026-12-10T17:30:49.305306+00:00"
     }
   ]
 }
