@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "generado": "2026-12-21T00:55:32.491780+00:00",
+  "generado": "2026-12-21T06:31:04.884425+00:00",
   "total": 597,
   "partidos": [
     {
@@ -14464,7 +14464,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-21T00:55:32.491691+00:00"
+      "actualizado_en": "2026-12-21T06:31:04.884330+00:00"
     },
     {
       "fixture_id": "401882765",
@@ -14487,7 +14487,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-21T00:55:32.491703+00:00"
+      "actualizado_en": "2026-12-21T06:31:04.884344+00:00"
     },
     {
       "fixture_id": "401885360",
@@ -14510,7 +14510,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-21T00:55:32.491711+00:00"
+      "actualizado_en": "2026-12-21T06:31:04.884352+00:00"
     },
     {
       "fixture_id": "401885362",
@@ -14533,7 +14533,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-21T00:55:32.491718+00:00"
+      "actualizado_en": "2026-12-21T06:31:04.884359+00:00"
     },
     {
       "fixture_id": "401888220",
@@ -14556,7 +14556,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-21T00:55:32.491726+00:00"
+      "actualizado_en": "2026-12-21T06:31:04.884367+00:00"
     },
     {
       "fixture_id": "401885363",
@@ -14578,7 +14578,8 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null
+      "resultado_final": null,
+      "actualizado_en": "2026-12-21T06:31:04.884374+00:00"
     },
     {
       "fixture_id": "401885358",
@@ -14600,7 +14601,8 @@
       "version_seleccion": 3,
       "alertas_enviadas": [],
       "snapshots": [],
-      "resultado_final": null
+      "resultado_final": null,
+      "actualizado_en": "2026-12-21T06:31:04.884380+00:00"
     }
   ]
 }
