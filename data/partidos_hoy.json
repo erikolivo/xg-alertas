@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-22",
-  "generado": "2026-12-22T18:58:27.103491+00:00",
+  "generado": "2026-12-22T21:07:53.279740+00:00",
   "total": 597,
   "partidos": [
     {
@@ -14600,7 +14600,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-22T18:58:27.103429+00:00"
+      "actualizado_en": "2026-12-22T21:07:53.279682+00:00"
     },
     {
       "fixture_id": "401885358",
@@ -14623,7 +14623,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-22T18:58:27.103443+00:00"
+      "actualizado_en": "2026-12-22T21:07:53.279694+00:00"
     }
   ]
 }
