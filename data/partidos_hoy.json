@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-25",
-  "generado": "2026-12-25T23:36:52.770392+00:00",
-  "total": 17,
+  "fecha": "2026-12-26",
+  "generado": "2026-12-26T02:02:42.102316+00:00",
+  "total": 26,
   "partidos": [
     {
       "fixture_id": "401878737",
@@ -24,7 +24,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770220+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102075+00:00"
     },
     {
       "fixture_id": "401879197",
@@ -47,7 +47,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770231+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102091+00:00"
     },
     {
       "fixture_id": "401878734",
@@ -70,7 +70,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770240+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102101+00:00"
     },
     {
       "fixture_id": "401879196",
@@ -93,7 +93,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770247+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102109+00:00"
     },
     {
       "fixture_id": "401878731",
@@ -116,7 +116,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770253+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102118+00:00"
     },
     {
       "fixture_id": "401878733",
@@ -139,7 +139,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770258+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102126+00:00"
     },
     {
       "fixture_id": "401878732",
@@ -162,7 +162,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770263+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102133+00:00"
     },
     {
       "fixture_id": "401878906",
@@ -185,7 +185,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770269+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102141+00:00"
     },
     {
       "fixture_id": "401878903",
@@ -208,7 +208,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770274+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102148+00:00"
     },
     {
       "fixture_id": "401878902",
@@ -231,7 +231,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770279+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102156+00:00"
     },
     {
       "fixture_id": "401878899",
@@ -254,7 +254,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770284+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102163+00:00"
     },
     {
       "fixture_id": "401878898",
@@ -277,7 +277,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770289+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102172+00:00"
     },
     {
       "fixture_id": "401878302",
@@ -300,7 +300,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770316+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102179+00:00"
     },
     {
       "fixture_id": "401878301",
@@ -323,7 +323,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770324+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102187+00:00"
     },
     {
       "fixture_id": "401878300",
@@ -346,7 +346,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770331+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102194+00:00"
     },
     {
       "fixture_id": "401878297",
@@ -369,7 +369,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770337+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102201+00:00"
     },
     {
       "fixture_id": "401878298",
@@ -392,7 +392,205 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2026-12-25T23:36:52.770343+00:00"
+      "actualizado_en": "2026-12-26T02:02:42.102208+00:00"
+    },
+    {
+      "fixture_id": "401878736",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Coventry City",
+      "visitante": "Chelsea",
+      "home_id": "388",
+      "away_id": "363",
+      "hora_utc": "14:00",
+      "favorito": "Chelsea",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102215+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401879195",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Manchester United",
+      "visitante": "Nottingham Forest",
+      "home_id": "360",
+      "away_id": "393",
+      "hora_utc": "16:30",
+      "favorito": "Manchester United",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102220+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878735",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "home_id": "384",
+      "away_id": "359",
+      "hora_utc": "19:00",
+      "favorito": "Arsenal",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102225+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401885351",
+      "liga_slug": "por.1",
+      "liga": "Liga Portugal",
+      "liga_pais": "Portugal",
+      "local": "Santa Clara",
+      "visitante": "Estrela",
+      "home_id": "12215",
+      "away_id": "21610",
+      "hora_utc": "15:30",
+      "favorito": "Santa Clara",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102229+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878901",
+      "liga_slug": "bel.1",
+      "liga": "Jupiler Pro League",
+      "liga_pais": "Belgium",
+      "local": "Anderlecht",
+      "visitante": "Sint-Truidense",
+      "home_id": "441",
+      "away_id": "936",
+      "hora_utc": "12:30",
+      "favorito": "Anderlecht",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102233+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878905",
+      "liga_slug": "bel.1",
+      "liga": "Jupiler Pro League",
+      "liga_pais": "Belgium",
+      "local": "Racing Genk",
+      "visitante": "Lommel SK",
+      "home_id": "938",
+      "away_id": "22269",
+      "hora_utc": "15:00",
+      "favorito": "Racing Genk",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102237+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878904",
+      "liga_slug": "bel.1",
+      "liga": "Jupiler Pro League",
+      "liga_pais": "Belgium",
+      "local": "KAA Gent",
+      "visitante": "Antwerp",
+      "home_id": "3611",
+      "away_id": "17544",
+      "hora_utc": "17:30",
+      "favorito": "KAA Gent",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102241+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878900",
+      "liga_slug": "bel.1",
+      "liga": "Jupiler Pro League",
+      "liga_pais": "Belgium",
+      "local": "KV Mechelen",
+      "visitante": "Zulte-Waregem",
+      "home_id": "7879",
+      "away_id": "4691",
+      "hora_utc": "18:15",
+      "favorito": "Zulte-Waregem",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102244+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878299",
+      "liga_slug": "sco.1",
+      "liga": "Scottish Premiership",
+      "liga_pais": "Scotland",
+      "local": "Heart of Midlothian",
+      "visitante": "Hibernian",
+      "home_id": "262",
+      "away_id": "258",
+      "hora_utc": "12:00",
+      "favorito": "Heart of Midlothian",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2026-12-26T02:02:42.102248+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
