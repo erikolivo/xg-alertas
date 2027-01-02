@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-02",
-  "generado": "2027-01-02T18:01:33.418947+00:00",
+  "generado": "2027-01-02T20:22:28.433378+00:00",
   "total": 95,
   "partidos": [
     {
@@ -1295,7 +1295,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418568+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433014+00:00"
     },
     {
       "fixture_id": "401879185",
@@ -1318,7 +1318,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418586+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433026+00:00"
     },
     {
       "fixture_id": "401879184",
@@ -1341,7 +1341,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418597+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433036+00:00"
     },
     {
       "fixture_id": "401879181",
@@ -1364,7 +1364,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418605+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433044+00:00"
     },
     {
       "fixture_id": "401879179",
@@ -1387,7 +1387,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418613+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433050+00:00"
     },
     {
       "fixture_id": "401879178",
@@ -1410,7 +1410,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418620+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433056+00:00"
     },
     {
       "fixture_id": "401878729",
@@ -1433,7 +1433,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418628+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433063+00:00"
     },
     {
       "fixture_id": "401882750",
@@ -1456,7 +1456,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418636+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433070+00:00"
     },
     {
       "fixture_id": "401882753",
@@ -1479,7 +1479,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418643+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433077+00:00"
     },
     {
       "fixture_id": "401882748",
@@ -1502,7 +1502,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418651+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433083+00:00"
     },
     {
       "fixture_id": "401882754",
@@ -1525,7 +1525,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418658+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433090+00:00"
     },
     {
       "fixture_id": "401875057",
@@ -1548,7 +1548,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418665+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433096+00:00"
     },
     {
       "fixture_id": "401875014",
@@ -1571,7 +1571,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418673+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433103+00:00"
     },
     {
       "fixture_id": "401875042",
@@ -1594,7 +1594,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418680+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433109+00:00"
     },
     {
       "fixture_id": "401875076",
@@ -1617,7 +1617,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418687+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433115+00:00"
     },
     {
       "fixture_id": "401874986",
@@ -1640,7 +1640,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418695+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433122+00:00"
     },
     {
       "fixture_id": "401876367",
@@ -1663,7 +1663,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418703+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433129+00:00"
     },
     {
       "fixture_id": "401876363",
@@ -1686,7 +1686,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418711+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433135+00:00"
     },
     {
       "fixture_id": "401876364",
@@ -1709,7 +1709,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418718+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433141+00:00"
     },
     {
       "fixture_id": "401876361",
@@ -1732,7 +1732,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418726+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433148+00:00"
     },
     {
       "fixture_id": "401876360",
@@ -1755,7 +1755,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418733+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433155+00:00"
     },
     {
       "fixture_id": "401885340",
@@ -1778,7 +1778,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418740+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433162+00:00"
     },
     {
       "fixture_id": "401878290",
@@ -1801,7 +1801,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418748+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433168+00:00"
     },
     {
       "fixture_id": "401878289",
@@ -1824,7 +1824,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418755+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433175+00:00"
     },
     {
       "fixture_id": "401878288",
@@ -1847,7 +1847,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418762+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433182+00:00"
     },
     {
       "fixture_id": "401878287",
@@ -1870,7 +1870,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418769+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433188+00:00"
     },
     {
       "fixture_id": "401879183",
@@ -1893,7 +1893,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418777+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433194+00:00"
     },
     {
       "fixture_id": "401879180",
@@ -1916,7 +1916,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418784+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433200+00:00"
     },
     {
       "fixture_id": "401882747",
@@ -1939,7 +1939,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418791+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433207+00:00"
     },
     {
       "fixture_id": "401882749",
@@ -1962,7 +1962,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418799+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433213+00:00"
     },
     {
       "fixture_id": "401882752",
@@ -1985,7 +1985,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418806+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433219+00:00"
     },
     {
       "fixture_id": "401882751",
@@ -2008,7 +2008,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418814+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433226+00:00"
     },
     {
       "fixture_id": "401882755",
@@ -2031,7 +2031,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418821+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433232+00:00"
     },
     {
       "fixture_id": "401874793",
@@ -2054,7 +2054,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418829+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433238+00:00"
     },
     {
       "fixture_id": "401874830",
@@ -2077,7 +2077,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418836+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433244+00:00"
     },
     {
       "fixture_id": "401874770",
@@ -2100,7 +2100,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418843+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433250+00:00"
     },
     {
       "fixture_id": "401875020",
@@ -2123,7 +2123,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418850+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433256+00:00"
     },
     {
       "fixture_id": "401875000",
@@ -2146,7 +2146,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418857+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433285+00:00"
     },
     {
       "fixture_id": "401876366",
@@ -2169,7 +2169,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418864+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433294+00:00"
     },
     {
       "fixture_id": "401876365",
@@ -2192,7 +2192,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418870+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433303+00:00"
     },
     {
       "fixture_id": "401876362",
@@ -2215,7 +2215,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418878+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433310+00:00"
     },
     {
       "fixture_id": "401876359",
@@ -2238,7 +2238,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418885+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433316+00:00"
     },
     {
       "fixture_id": "401885353",
@@ -2261,7 +2261,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418892+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433323+00:00"
     },
     {
       "fixture_id": "401885349",
@@ -2284,7 +2284,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418898+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433329+00:00"
     },
     {
       "fixture_id": "401878286",
@@ -2307,7 +2307,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418906+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433335+00:00"
     },
     {
       "fixture_id": "401878285",
@@ -2330,7 +2330,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-02T18:01:33.418913+00:00"
+      "actualizado_en": "2027-01-02T20:22:28.433340+00:00"
     }
   ]
 }
