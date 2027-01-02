@@ -1,7 +1,7 @@
 {
-  "fecha": "2027-01-01",
-  "generado": "2027-01-01T21:51:52.195046+00:00",
-  "total": 75,
+  "fecha": "2027-01-02",
+  "generado": "2027-01-02T00:58:12.208654+00:00",
+  "total": 95,
   "partidos": [
     {
       "fixture_id": "401878737",
@@ -1295,7 +1295,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194880+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208400+00:00"
     },
     {
       "fixture_id": "401879185",
@@ -1318,7 +1318,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194887+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208413+00:00"
     },
     {
       "fixture_id": "401879184",
@@ -1341,7 +1341,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194893+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208420+00:00"
     },
     {
       "fixture_id": "401879181",
@@ -1364,7 +1364,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194898+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208426+00:00"
     },
     {
       "fixture_id": "401879179",
@@ -1387,7 +1387,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194902+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208431+00:00"
     },
     {
       "fixture_id": "401879178",
@@ -1410,7 +1410,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194906+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208436+00:00"
     },
     {
       "fixture_id": "401878729",
@@ -1433,7 +1433,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194910+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208441+00:00"
     },
     {
       "fixture_id": "401882750",
@@ -1456,7 +1456,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194916+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208448+00:00"
     },
     {
       "fixture_id": "401882753",
@@ -1479,7 +1479,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194921+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208454+00:00"
     },
     {
       "fixture_id": "401882748",
@@ -1502,7 +1502,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194925+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208460+00:00"
     },
     {
       "fixture_id": "401882754",
@@ -1525,7 +1525,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194930+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208466+00:00"
     },
     {
       "fixture_id": "401875057",
@@ -1548,7 +1548,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194935+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208472+00:00"
     },
     {
       "fixture_id": "401875014",
@@ -1571,7 +1571,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194939+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208477+00:00"
     },
     {
       "fixture_id": "401875042",
@@ -1594,7 +1594,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194945+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208483+00:00"
     },
     {
       "fixture_id": "401875076",
@@ -1617,7 +1617,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194951+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208488+00:00"
     },
     {
       "fixture_id": "401874986",
@@ -1640,7 +1640,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194956+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208494+00:00"
     },
     {
       "fixture_id": "401876367",
@@ -1663,7 +1663,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194962+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208500+00:00"
     },
     {
       "fixture_id": "401876363",
@@ -1686,7 +1686,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194967+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208506+00:00"
     },
     {
       "fixture_id": "401876364",
@@ -1709,7 +1709,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194972+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208511+00:00"
     },
     {
       "fixture_id": "401876361",
@@ -1732,7 +1732,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194977+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208516+00:00"
     },
     {
       "fixture_id": "401876360",
@@ -1755,7 +1755,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194983+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208521+00:00"
     },
     {
       "fixture_id": "401885340",
@@ -1778,7 +1778,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194988+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208527+00:00"
     },
     {
       "fixture_id": "401878290",
@@ -1801,7 +1801,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194993+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208532+00:00"
     },
     {
       "fixture_id": "401878289",
@@ -1824,7 +1824,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.194998+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208538+00:00"
     },
     {
       "fixture_id": "401878288",
@@ -1847,7 +1847,7 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.195002+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208543+00:00"
     },
     {
       "fixture_id": "401878287",
@@ -1870,7 +1870,447 @@
       "alertas_enviadas": [],
       "snapshots": [],
       "resultado_final": null,
-      "actualizado_en": "2027-01-01T21:51:52.195006+00:00"
+      "actualizado_en": "2027-01-02T00:58:12.208548+00:00"
+    },
+    {
+      "fixture_id": "401879183",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Chelsea",
+      "visitante": "Newcastle United",
+      "home_id": "363",
+      "away_id": "361",
+      "hora_utc": "14:00",
+      "favorito": "Chelsea",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208551+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401879180",
+      "liga_slug": "eng.1",
+      "liga": "Premier League",
+      "liga_pais": "England",
+      "local": "Manchester City",
+      "visitante": "Tottenham Hotspur",
+      "home_id": "382",
+      "away_id": "367",
+      "hora_utc": "16:30",
+      "favorito": "Manchester City",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208554+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401882747",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Villarreal",
+      "visitante": "Sevilla",
+      "home_id": "102",
+      "away_id": "243",
+      "hora_utc": "13:00",
+      "favorito": "Villarreal",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208559+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401882749",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Real Madrid",
+      "visitante": "Getafe",
+      "home_id": "86",
+      "away_id": "2922",
+      "hora_utc": "15:15",
+      "favorito": "Real Madrid",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208562+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401882752",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Málaga",
+      "visitante": "Elche",
+      "home_id": "99",
+      "away_id": "3751",
+      "hora_utc": "17:30",
+      "favorito": "Málaga",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208565+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401882751",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Racing Santander",
+      "visitante": "Athletic Club",
+      "home_id": "87",
+      "away_id": "93",
+      "hora_utc": "17:30",
+      "favorito": "Athletic Club",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208569+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401882755",
+      "liga_slug": "esp.1",
+      "liga": "La Liga",
+      "liga_pais": "Spain",
+      "local": "Celta Vigo",
+      "visitante": "Deportivo",
+      "home_id": "85",
+      "away_id": "90",
+      "hora_utc": "20:00",
+      "favorito": "Celta Vigo",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208572+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401874793",
+      "liga_slug": "ita.1",
+      "liga": "Serie A",
+      "liga_pais": "Italy",
+      "local": "Internazionale",
+      "visitante": "Sassuolo",
+      "home_id": "110",
+      "away_id": "3997",
+      "hora_utc": "11:30",
+      "favorito": "Internazionale",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208575+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401874830",
+      "liga_slug": "ita.1",
+      "liga": "Serie A",
+      "liga_pais": "Italy",
+      "local": "Como",
+      "visitante": "Lecce",
+      "home_id": "2572",
+      "away_id": "113",
+      "hora_utc": "14:00",
+      "favorito": "Como",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208579+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401874770",
+      "liga_slug": "ita.1",
+      "liga": "Serie A",
+      "liga_pais": "Italy",
+      "local": "Udinese",
+      "visitante": "Atalanta",
+      "home_id": "118",
+      "away_id": "105",
+      "hora_utc": "14:00",
+      "favorito": "Atalanta",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208581+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401875020",
+      "liga_slug": "ita.1",
+      "liga": "Serie A",
+      "liga_pais": "Italy",
+      "local": "Parma",
+      "visitante": "Napoli",
+      "home_id": "115",
+      "away_id": "114",
+      "hora_utc": "17:00",
+      "favorito": "Napoli",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208585+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401875000",
+      "liga_slug": "ita.1",
+      "liga": "Serie A",
+      "liga_pais": "Italy",
+      "local": "Bologna",
+      "visitante": "Juventus",
+      "home_id": "107",
+      "away_id": "111",
+      "hora_utc": "19:45",
+      "favorito": "Juventus",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208590+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401876366",
+      "liga_slug": "fra.1",
+      "liga": "Ligue 1",
+      "liga_pais": "France",
+      "local": "Le Mans",
+      "visitante": "Lyon",
+      "home_id": "2697",
+      "away_id": "167",
+      "hora_utc": "14:00",
+      "favorito": "Lyon",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208594+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401876365",
+      "liga_slug": "fra.1",
+      "liga": "Ligue 1",
+      "liga_pais": "France",
+      "local": "Lille",
+      "visitante": "Strasbourg",
+      "home_id": "166",
+      "away_id": "180",
+      "hora_utc": "16:15",
+      "favorito": "Lille",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208597+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401876362",
+      "liga_slug": "fra.1",
+      "liga": "Ligue 1",
+      "liga_pais": "France",
+      "local": "Paris FC",
+      "visitante": "Le Havre AC",
+      "home_id": "6851",
+      "away_id": "3236",
+      "hora_utc": "16:15",
+      "favorito": "Paris FC",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208600+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401876359",
+      "liga_slug": "fra.1",
+      "liga": "Ligue 1",
+      "liga_pais": "France",
+      "local": "Lens",
+      "visitante": "Paris Saint-Germain",
+      "home_id": "175",
+      "away_id": "160",
+      "hora_utc": "19:45",
+      "favorito": "Paris Saint-Germain",
+      "favorito_es_local": false,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208603+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401885353",
+      "liga_slug": "por.1",
+      "liga": "Liga Portugal",
+      "liga_pais": "Portugal",
+      "local": "Moreirense",
+      "visitante": "Académico de Viseu",
+      "home_id": "3696",
+      "away_id": "21607",
+      "hora_utc": "15:30",
+      "favorito": "Moreirense",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208606+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401885349",
+      "liga_slug": "por.1",
+      "liga": "Liga Portugal",
+      "liga_pais": "Portugal",
+      "local": "Vitória de Guimaraes",
+      "visitante": "Rio Ave",
+      "home_id": "5309",
+      "away_id": "3822",
+      "hora_utc": "20:30",
+      "favorito": "Vitória de Guimaraes",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208609+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878286",
+      "liga_slug": "sco.1",
+      "liga": "Scottish Premiership",
+      "liga_pais": "Scotland",
+      "local": "Rangers",
+      "visitante": "Celtic",
+      "home_id": "257",
+      "away_id": "256",
+      "hora_utc": "12:00",
+      "favorito": "Rangers",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208612+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
+    },
+    {
+      "fixture_id": "401878285",
+      "liga_slug": "sco.1",
+      "liga": "Scottish Premiership",
+      "liga_pais": "Scotland",
+      "local": "St Mirren",
+      "visitante": "Aberdeen",
+      "home_id": "250",
+      "away_id": "263",
+      "hora_utc": "14:30",
+      "favorito": "St Mirren",
+      "favorito_es_local": true,
+      "tipo_pronostico": "monitoreo_automatico",
+      "confianza": "",
+      "cuota_local": null,
+      "cuota_visitante": null,
+      "seleccionado_en": "2027-01-02T00:58:12.208614+00:00",
+      "version_seleccion": 3,
+      "alertas_enviadas": [],
+      "snapshots": [],
+      "resultado_final": null
     }
   ]
 }
